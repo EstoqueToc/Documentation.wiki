@@ -105,4 +105,13 @@ essa que é feita quando qualquer componente estiver com níveis acima do ideal,
 envia notificações informando se o totem está ok, em alerta, ou em um nível crítico. Além disso, o Slack 
 também faz o envio dos arquivos logs para o cliente diariamente.
 
-`Deficiência`:
+`Acessibilidade em Libras `:
+Essa API é fornecida pelo governo brasileiro e é projetada para fornecer acessibilidade em Libras (Língua Brasileira de Sinais) para pessoas surdas ou com deficiência auditiva. Essa API pode ser integrada em sites ou aplicativos governamentais para fornecer tradução de conteúdo para Libras em tempo real. Isso ajuda a garantir que o conteúdo online seja acessível para todos os cidadãos, independentemente de suas necessidades de acessibilidade.
+
+`Leitor de Código de Barras`:
+Essa API permite que um programa de software interprete e processe informações contidas em códigos de barras. Os códigos de barras são amplamente utilizados em diversos setores, como varejo, logística e saúde, para identificar produtos, rastrear inventário, registrar transações e muito mais. Com uma API de leitor de código de barras, você pode integrar essa funcionalidade em seu aplicativo para escanear e interpretar códigos de barras automaticamente, seja através da câmera de um dispositivo móvel ou de um scanner.
+
+`E-mail`:
+Uma API de e-mail é um conjunto de rotinas, protocolos e ferramentas que permitem que um programa de software acesse recursos ou serviços relacionados a e-mails. Essa API pode ser usada para enviar, receber, verificar e gerenciar e-mails de forma automatizada. Por exemplo, você pode usar uma API de e-mail para enviar e-mails de confirmação de registro em um site, para criar campanhas de e-mail marketing automatizadas, ou até mesmo para integrar funcionalidades de e-mail em um aplicativo móvel.
+
+Essas APIs são ferramentas poderosas que adicionam funcionalidades em nosso aplicativo e sistema, melhorando a experiência de nossos usuários e ampliando o alcance e acessibilidade dos nossos serviços.
