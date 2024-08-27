@@ -2,7 +2,9 @@
 
 A **EstoqueToc** é um sistema de gerenciamento de estocagem que tem como objetivo gerar funcionalidades tecnológicas que proporcionem agilidade, facilidade, praticidade para atender empresas de pequeno e médio porte.
 
-Segundo dados da Associação Brasileira de Logística (ABRALOG), o custo médio do estoque no Brasil é de 12,6% do faturamento bruto das empresas, sendo que cerca de 30% desse valor corresponde a perdas por problemas de gestão. É um dos principais desafios enfrentados pelas empresas no cenário atual, portanto, a EstoqueToc veio como um projeto viável que visa contribuir como uma solução inovadora e eficaz para o gerenciamento de estoque de mercadorias em pequenas e médias empresas, gerando menor impacto financeiro causado devido a perdas frequentes de produtos.
+Segundo dados da Associação Brasileira de Logística (ABRALOG), o custo médio do estoque no Brasil é de 12,6% do faturamento bruto das empresas, sendo que cerca de 30% desse valor corresponde a perdas por problemas de gestão. É um dos principais desafios enfrentados pelas empresas no cenário atual. A EstoqueToc veio como uma solução inovadora e eficaz para o gerenciamento de estoque de mercadorias em pequenas e médias empresas, gerando menor impacto financeiro causado devido a perdas frequentes de produtos.
+
+Com a evolução da tecnologia e as necessidades emergentes das empresas, a EstoqueToc será atualizada para uma nova versão que incluirá não apenas uma aplicação web, mas também uma aplicação móvel, inicialmente para Android, desenvolvida em Kotlin. Esta nova versão será migrada para a nuvem, utilizando a infraestrutura da AWS, garantindo maior escalabilidade, segurança e disponibilidade. Além disso, novas funcionalidades serão implementadas, como o cadastro em lote de usuários e produtos, e a capacidade de cadastrar produtos utilizando um leitor de código de barras diretamente na aplicação Android.
 
 ***
 
@@ -10,17 +12,9 @@ Segundo dados da Associação Brasileira de Logística (ABRALOG), o custo médio
 
 O estoque é um dos ativos mais importantes de uma empresa, pois representa o seu capital investido em produtos ou materiais que serão utilizados na produção ou na venda.
 
-Segundo pesquisa realizado pela H2R Pesquisas Avançadas, denominado Índice de Produtividade Tecnológica (IPT) de logística, apesar de 92% dos varejistas afirmarem possuir um setor voltado para gestão de estoques, somente cerca de 1/3 deles investem em sistemas de gestão. Ainda segundo a pesquisa, para pequenas e médias empresas, o investimento em tecnologias para gestão de estoques e todo processo de logístico ainda é um desafio. Isso porque, no que se refere a investimento em tecnologia, quase 30% dos pequenos negócios ainda não entraram no mercado digital, segundo pesquisa realizada pelo Sebrae e Fundação Getúlio Vargas (FGV). Isso significa que as empresas ainda não utilizam, por exemplo, ferramentas básicas como sites, aplicativos de venda e redes sociais.
+Apesar de 92% dos varejistas afirmarem possuir um setor voltado para gestão de estoques, somente cerca de 1/3 deles investem em sistemas de gestão, conforme pesquisa realizada pela H2R Pesquisas Avançadas. Para pequenas e médias empresas, o investimento em tecnologias para gestão de estoques e processos logísticos ainda é um desafio. Isso é evidenciado pelo fato de que quase 30% dos pequenos negócios ainda não entraram no mercado digital, de acordo com o Sebrae e a FGV.
 
-Existem diferentes tipos de sistemas de gerenciamento de estoque, que podem variar de acordo com o porte, o segmento e as necessidades da empresa. Alguns dos principais tipos são:
-
-* `Manual`: é o método mais simples e rudimentar de controle de estoque, que consiste em registrar as entradas e saídas de itens em planilhas, cadernos ou fichas. Esse método é pouco eficaz, pois demanda muito tempo, trabalho e espaço, além de estar sujeito a erros humanos e fraudes.
-
-* `Periódico`: é o método que consiste em realizar inventários periódicos do estoque, ou seja, contar fisicamente os itens em determinados intervalos de tempo. Esse método é mais confiável que o manual, mas ainda é trabalhoso, demorado e pode causar interrupções nas operações da empresa.
-
-* `Perpétuo`: é o método mais avançado e preciso de controle de estoque, que consiste em utilizar um software para registrar e atualizar automaticamente as entradas e saídas de itens no estoque. Esse método é o mais recomendado, pois permite um controle contínuo, rápido e seguro do estoque, além de fornecer relatórios e indicadores gerenciais.
-
-Portanto, podemos concluir que ter um sistema de controle de estoque pode evitar a desorganização nos processos, evitar a falta de produtos ou mercadoria parada por muito tempo, desperdícios, excessos e perdas, acarretando prejuízos no cumprimento dos prazos de entrega, a rentabilidade e a competitividade do negócio. Isso porque o gestor consegue acompanhar a previsão de demanda e ter maior previsibilidade de consumo para saber quando adquirir matéria-prima.
+A EstoqueToc atende essa necessidade crítica ao fornecer um sistema de controle de estoque que evita desorganização nos processos, falta de produtos, mercadorias paradas por muito tempo, desperdícios, excessos e perdas, tudo isso impactando positivamente na rentabilidade e competitividade do negócio. Com a nova versão, que inclui uma aplicação móvel e funcionalidades avançadas como cadastro em lote e leitor de código de barras, a EstoqueToc se posiciona ainda mais como uma ferramenta essencial para a gestão eficiente de estoques.
 
 ***
 
